@@ -1,0 +1,76 @@
+# ==============================================================================
+# Vivado / Vitis / Xilinx Toolchain Build Artifacts
+# ==============================================================================
+*.jou
+*.log
+*.str
+*.dmp
+*.pb
+*.wdb
+*.xpr
+*.bit
+*.bin
+*.ltx
+*.xsa
+*.hdf
+*.elf
+*.o
+*.d
+*.a
+*.map
+*.srec
+*.mcs
+*.prm
+*.cfi
+
+.Xil/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+vivado_pid*.str
+hs_err_pid*.log
+webtalk*
+usage_statistics_webtalk.*
+
+# Vitis / SDK workspaces
+.metadata/
+.analytics/
+_ide/
+Debug/
+Release/
+export/
+hw_platform*/
+psu_init*
+ps7_init*
+
+# ==============================================================================
+# Python
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# ==============================================================================
+# Node / Docs Build Bloat (exclude accidental local generators)
+# ==============================================================================
+node_modules/
+package-lock.json
+
+# ==============================================================================
+# OS & Editor Files
+# ==============================================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
