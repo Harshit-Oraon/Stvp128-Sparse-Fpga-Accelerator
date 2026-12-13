@@ -48,6 +48,10 @@ Two architectural changes enabled timing closure at 100 MHz while cutting resour
 
 ## 3. Stage 2: STVP-128 ($128 \times 128$ Sparse Tensor and Vision Processor)
 
+![STVP-128 System & Micro-Architecture Block Diagram](images/stvp128_block_diagram.png)
+
+> Editable Dia source: [`diagrams/stvp128_block_diagram.dia`](diagrams/stvp128_block_diagram.dia)
+
 ### 3.1 Zynq-7020 System Integration
 The ARM Cortex-A9 Processing System (PS7) connects to the Programmable Logic (PL) over three AXI paths:
 - **Control Path (`M_AXI_GP0`)**: 32-bit AXI4-Lite master driving STVP-128 control/status registers (`0x40000000`) and AXI DMA 7.1 register interface.

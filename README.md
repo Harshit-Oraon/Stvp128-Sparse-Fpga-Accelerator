@@ -15,13 +15,14 @@
 1. [Project Overview & Objectives](#project-overview--objectives)
 2. [Key Technical Contributions](#key-technical-contributions)
 3. [System Architecture & Workflow](#system-architecture--workflow)
-4. [Hardware & Software Requirements](#hardware--software-requirements)
-5. [Repository Structure](#repository-structure)
-6. [Setup & Execution Instructions](#setup--execution-instructions)
-7. [Verification & Performance Results](#verification--performance-results)
-8. [Screenshots & Visuals](#screenshots--visuals)
-9. [Limitations & Future Improvements](#limitations--future-improvements)
-10. [Authors, Acknowledgements & References](#authors-acknowledgements--references)
+4. [Real-World Applications & Project Importance](#real-world-applications--project-importance)
+5. [Hardware & Software Requirements](#hardware--software-requirements)
+6. [Repository Structure](#repository-structure)
+7. [Setup & Execution Instructions](#setup--execution-instructions)
+8. [Verification & Performance Results](#verification--performance-results)
+9. [Screenshots & Visuals](#screenshots--visuals)
+10. [Limitations & Future Improvements](#limitations--future-improvements)
+11. [Authors, Acknowledgements & References](#authors-acknowledgements--references)
 
 ---
 
@@ -48,6 +49,10 @@ This project designs, implements, and verifies on physical silicon (**Avnet/Digi
 
 ## System Architecture & Workflow
 
+![STVP-128 System & Micro-Architecture Block Diagram](docs/images/stvp128_block_diagram.png)
+
+> Editable Dia source: [`docs/diagrams/stvp128_block_diagram.dia`](docs/diagrams/stvp128_block_diagram.dia)
+
 ```text
 Stage 1a (50 MHz Baseline) ──[LUTRAM + 1-Stage Pipeline]──▶ Stage 1b (100 MHz, 609 LUTs)
                                                                        │
@@ -63,6 +68,78 @@ Stage 1a (50 MHz Baseline) ──[LUTRAM + 1-Stage Pipeline]──▶ Stage 1b (
   - `S2MM` writes Sobel edge-map words back to DDR3; `xlconcat_0` routes `DONE` and DMA interrupts to `IRQ_F2P`.
 
 See [docs/architecture.md](docs/architecture.md) and [docs/register_map.md](docs/register_map.md) for complete block diagrams, equations, and register tables.
+
+---
+
+## Real-World Applications & Project Importance
+
+### Why This Project Matters
+Modern edge-AI devices (drones, smart cameras, wearables, and IoT voice nodes) run on tight power and silicon budgets. Across neural layers, spatial image filters, and acoustic template matchers, **46% to 94% of runtime activations are zero**. Standard processors and dense hardware accelerators still fetch, multiply, and switch transistors on those zeros.
+
+`STVP-128` demonstrates on physical Zynq-7020 silicon how **hardware zero-operand gating** and **streaming DMA co-design** solve this:
+- **Energy-Proportional Switching**: Combinational zero-gating freezes multiplier inputs and accumulator updates whenever an activation is zero, eliminating **46.4%–93.8%** of unnecessary multiplier activity.
+- **Zero DSP48E1 Footprint**: All 16 parallel INT8 $\times$ INT8 multipliers and accumulators close timing at **100 MHz (`WNS = +1.830 ns`)** using just **10.68% of LUTs (5,683 / 53,200)** and **0 DSP48E1 slices**, leaving all **220 DSP slices** available for heavier downstream layers.
+- **Unified Tensor + Vision SoC Engine**: A single compact IP core switches dynamically between **Mode 0** (16-PE sparse tensor dot products for AI/audio) and **Mode 1** (single-pass line-buffered 2D Sobel vision filtering) over bi-directional AXI4 DMA.
+
+---
+
+### Application 1 (Final Project — 2D Computer Vision): Real-Time 128×128 Sobel Edge Detection via Bi-Directional AXI4 DMA
+
+- **What It Does**: Streams the classic 128 $\times$ 128 grayscale *Cameraman* frame (16,384 bytes) from DDR3 over `AXI DMA MM2S` into two on-chip 128-byte BRAM line buffers ($L_0, L_1$) and a $3 \times 3$ sliding window, computes $|G_x| + |G_y|$ (saturated to 255) at **one pixel per clock cycle**, packs 4 edge pixels per 32-bit word, and streams the filtered edge map back to DDR3 via `AXI DMA S2MM` with **zero CPU pixel-loop load**.
+- **Silicon Outcome**: 100% functional match against the Python/ARM golden Sobel edge map over the full bi-directional DMA path.
+
+| Input Frame (`128×128` Cameraman) | Golden Sobel Reference |
+| :---: | :---: |
+| ![Cameraman Input](docs/images/real_cameraman_128x128.png) | ![Cameraman Golden Sobel](docs/images/cameraman_sobel_golden.png) |
+
+| Demo 2 GUI Dashboard (MM2S -> Sobel -> S2MM) | Demo 2 Silicon UART Output (PuTTY + XSCT) |
+| :---: | :---: |
+| ![Demo 2 Image Viewer](docs/images/demo2_gui_image.jpg) | ![Demo 2 Silicon Terminal](docs/images/demo2_silicon_terminal.jpg) |
+
+- **Real-World Uses**:
+  - **Autonomous Robotics & Drones**: Low-latency obstacle boundary extraction and lane/contour tracking before SLAM or path planning.
+  - **Industrial Visual Inspection**: High-speed surface crack, PCB trace, and defect detection on factory conveyor lines.
+  - **Smart Edge Cameras**: On-sensor feature extraction and bandwidth compression prior to wireless transmission.
+  - **Medical Imaging Preprocessing**: Real-time anatomical boundary enhancement for portable ultrasound and X-ray scanners.
+
+---
+
+### Application 2 (Final Project — Edge Voice AI): Spoken Digit Keyword Recognition (`"7"`, FSDD) with Dynamic Silence Zero-Gating
+
+- **What It Does**: Converts a real 8 kHz, 16-bit PCM speech recording of the spoken digit `"7"` (435 ms) from the **Free Spoken Digit Dataset (FSDD)** into a 128 $\times$ 128 quantised time–frequency spectrogram (16,384 cells) and streams it alongside the acoustic template through the **16-PE SIMD Mode 0 engine**. Silent frames and inactive frequency bands trigger per-lane hardware zero-gating automatically.
+- **Silicon Outcome**: Correctly classified **`"Digit 7"`** (`16,699` hardware acoustic match score) while dynamically gating **7,601 / 16,384 (46.4%)** silent spectral cells.
+
+| Input 128×128 Speech Spectrogram | Demo 3 Voice AI GUI & Zero-Gating Activity Map |
+| :---: | :---: |
+| ![Spoken Digit 7 Spectrogram](docs/images/spoken_digit_7_spectrogram_128x128.png) | ![Demo 3 Audio Viewer](docs/images/demo3_gui_audio.jpg) |
+
+| Demo 3 Silicon UART Output (PuTTY + XSCT) |
+| :---: |
+| ![Demo 3 Silicon Terminal](docs/images/demo3_silicon_terminal.jpg) |
+
+- **Real-World Uses**:
+  - **Always-On Wake-Word & Keyword Spotting**: Ultra-low-power voice command detection (`"Yes"`, `"No"`, `"Stop"`, digits) in smart home hubs.
+  - **Battery-Powered IoT & Wearables**: Extends battery life in smartwatches, hearables, and hearing aids by freezing multiplier switching during natural speech pauses.
+  - **Hands-Free Automotive & Industrial Control**: Deterministic, offline voice command execution without cloud latency or privacy exposure.
+
+---
+
+### Core Hardware Benchmark (Demo 1) & Stage 1 Applications
+
+- **Stage 2 Demo 1 (128×128 Sparse Tensor Dot Product)**: Verified 16,384 INT8 $\times$ INT8 elements on ZedBoard with **bit-exact match ($Y = 21$)**, **76.7% multipliers zero-gated (`12,561 / 16,384`)**, and hardware ID `0x53545650` (`"STVP"`).
+
+| Demo 1 16-PE Architecture & Timing Dashboard | Demo 1 Silicon UART Output (PuTTY + XSCT) |
+| :---: | :---: |
+| ![Demo 1 Core Dashboard](docs/images/demo1_gui_dashboard.jpg) | ![Demo 1 Silicon Terminal](docs/images/demo1_silicon_terminal.jpg) |
+
+- **Stage 1 (64-Element Core, 100 MHz)**: Verified four additional edge workloads in [`firmware/stage1_app/applications/`](firmware/stage1_app/applications/) with **100% bit-exact match** and **1.7×–1.8× end-to-end speed-up** over the ARM Cortex-A9 reference:
+
+| Stage 1 Application | Workload (`N = 64`) | Multiplier Zero-Gating | End-to-End Speed-Up |
+| :--- | :--- | :---: | :---: |
+| 1. Handwritten Digit Recognition | $8 \times 8$ neural layer (10 classes, digit `"7"`) | **68.8%** | **1.7×** |
+| 2. Image-Patch Edge Detection | $8 \times 8$ spatial filter (diagonal & flat patches) | **93.8%** | **1.8×** |
+| 3. Audio Keyword Spectral Matcher | 64-band spectral frame (`"YES"`, `"NO"`, `"STOP"`) | **64.1%** | **1.7×** |
+| 4. Recommendation Vector Search | 64-dim user–item embedding similarity (5 items) | **84.4%** | **1.7×** |
 
 ---
 
@@ -92,16 +169,20 @@ stvp128-sparse-fpga-accelerator/
 │   ├── architecture.md                # Stage 1 & Stage 2 micro-architecture details
 │   ├── register_map.md                # AXI4-Lite register maps (0x43C00000 & 0x40000000)
 │   ├── verification_results.md        # Resource, timing, power, and silicon tables
-│   └── images/                        # Vivado & PuTTY verification captures
-├── rtl/                               # SystemVerilog/Verilog RTL sources (to be populated)
+│   ├── diagrams/
+│   │   └── stvp128_block_diagram.dia  # Editable Dia system & micro-architecture diagram
+│   └── images/                        # Block diagram, Vivado, GUI & PuTTY captures
+├── rtl/                               # SystemVerilog/Verilog RTL sources
 │   ├── stage1_core/
 │   └── stage2_stvp128/
-├── vivado/                            # Vivado BD Tcl scripts & XDC constraints (to be populated)
-├── firmware/                          # Vitis bare-metal C applications (to be populated)
+├── vivado/                            # Vivado BD Tcl scripts & XDC constraints
+│   ├── stage1/
+│   └── stage2/
+├── firmware/                          # Vitis bare-metal C applications
 │   ├── stage1_app/
 │   └── stage2_app/
 └── scripts/
-    ├── xsct/                          # JTAG programming & ELF launch scripts (to be populated)
+    ├── xsct/                          # JTAG programming & ELF launch scripts
     └── python/                        # Golden models, dashboards & requirements.txt
 ```
 
@@ -111,8 +192,10 @@ stvp128-sparse-fpga-accelerator/
 
 1. **Vivado Hardware Build**:
    - Open Vivado 2023.2, target `xc7z020clg484-1` (ZedBoard preset).
-   - Source the block design script in `vivado/scripts/` (e.g., `source create_stage2_bd.tcl`).
-   - Run Synthesis (`Flow_AreaOptimized_high` for Stage 1b), Implementation (`Performance_ExplorePostRoutePhysOpt` for Stage 1b), Generate Bitstream, and Export Hardware (`.xsa`, including bitstream).
+   - Source the block design script for the stage you are building:
+     - **Stage 1**: `source vivado/stage1/build_project.tcl` (50 MHz) or `source vivado/stage1/build_100mhz.tcl` (100 MHz with `Flow_AreaOptimized_high` and `Performance_ExplorePostRoutePhysOpt`).
+     - **Stage 2 (`STVP-128`)**: `source vivado/stage2/create_project.tcl` (or `vivado/stage2/rebuild_impl.tcl`).
+   - Generate Bitstream and Export Hardware (`.xsa`, including bitstream).
 2. **Vitis Bare-Metal Firmware**:
    - Create a platform project from the exported `.xsa` in Vitis 2023.2.
    - Build the bare-metal C application (`firmware/stage1_app/main.c` or `firmware/stage2_app/main.c`) targeting `ps7_cortexa9_0`.
@@ -120,7 +203,13 @@ stvp128-sparse-fpga-accelerator/
    - Set ZedBoard jumpers to **JTAG boot mode** and connect UART1 (115,200 baud, 8N1) in PuTTY.
    - Run the XSCT script to program the FPGA bitstream, execute `ps7_init`, download the `.elf`, and start Cortex-A9 core 0:
      ```powershell
-     xsct scripts/xsct/run_zedboard.tcl
+     # Stage 1 (64-element core)
+     xsct scripts/xsct/program_stage1_zedboard.tcl
+
+     # Stage 2 (STVP-128): Demo 1 (Core), Demo 2 (Sobel Image), or Demo 3 (Voice AI)
+     xsct scripts/xsct/run_core.tcl
+     xsct scripts/xsct/run_image.tcl
+     xsct scripts/xsct/run_audio.tcl
      ```
 4. **Python Reference & Dashboards**:
    ```bash
@@ -164,8 +253,6 @@ stvp128-sparse-fpga-accelerator/
 | PuTTY Silicon Verification Dashboard |
 | :---: |
 | ![PuTTY Terminal Dashboard](docs/images/putty_terminal_dashboard.png) |
-
-*(Additional placeholder: add Stage 2 `STVP-128` Demo 1–3 Python viewer captures and a `HardwareDemo.mp4` release link if desired.)*
 
 ---
 

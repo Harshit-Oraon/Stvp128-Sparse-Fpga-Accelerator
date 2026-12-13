@@ -1,0 +1,1440 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dia:diagram xmlns:dia="http://www.lysator.liu.se/~alla/dia/">
+  <dia:diagramdata>
+    <dia:attribute name="background"><dia:color val="#ffffff"/></dia:attribute>
+    <dia:attribute name="pagebreak"><dia:color val="#000099"/></dia:attribute>
+    <dia:attribute name="paper">
+      <dia:composite type="paper">
+        <dia:attribute name="name"><dia:string>#A3#</dia:string></dia:attribute>
+        <dia:attribute name="tmargin"><dia:real val="1.0"/></dia:attribute>
+        <dia:attribute name="bmargin"><dia:real val="1.0"/></dia:attribute>
+        <dia:attribute name="lmargin"><dia:real val="1.0"/></dia:attribute>
+        <dia:attribute name="rmargin"><dia:real val="1.0"/></dia:attribute>
+        <dia:attribute name="is_portrait"><dia:boolean val="false"/></dia:attribute>
+        <dia:attribute name="scaling"><dia:real val="1"/></dia:attribute>
+        <dia:attribute name="fitto"><dia:boolean val="false"/></dia:attribute>
+      </dia:composite>
+    </dia:attribute>
+    <dia:attribute name="grid">
+      <dia:composite type="grid">
+        <dia:attribute name="width_x"><dia:real val="1"/></dia:attribute>
+        <dia:attribute name="width_y"><dia:real val="1"/></dia:attribute>
+        <dia:attribute name="visible_x"><dia:int val="0"/></dia:attribute>
+        <dia:attribute name="visible_y"><dia:int val="0"/></dia:attribute>
+        <dia:composite type="color"/>
+      </dia:composite>
+    </dia:attribute>
+    <dia:attribute name="color"><dia:color val="#d8e5e5"/></dia:attribute>
+    <dia:attribute name="guides">
+      <dia:composite type="guides">
+        <dia:attribute name="hguides"/>
+        <dia:attribute name="vguides"/>
+      </dia:composite>
+    </dia:attribute>
+  </dia:diagramdata>
+  <dia:layer name="Background" visible="true">
+    <dia:object type="Standard - Box" version="0" id="O0">
+      <dia:attribute name="obj_pos"><dia:point val="0.0,0.0"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="-0.06,-0.06;49.06,27.66"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="0.0,0.0"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="49.0"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="27.6"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.06"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#cbd5e1"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#f8fafc"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.0"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O1">
+      <dia:attribute name="obj_pos"><dia:point val="0.8,0.6"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="0.74,0.54;48.26,2.56"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="0.8,0.6"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="47.4"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="1.9"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.06"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#1e3a8a"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#1e3a8a"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.25"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O2">
+      <dia:attribute name="obj_pos"><dia:point val="24.5,1.35"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="-7.521000000000001,0.40700000000000025;56.521,2.293"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#STVP-128: Sparse Tensor &amp; 2D Vision Accelerator on Xilinx Zynq-7020 SoC#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.82"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="24.5,1.35"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#ffffff"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O3">
+      <dia:attribute name="obj_pos"><dia:point val="24.5,2.1"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="-6.300000000000004,1.5250000000000001;55.300000000000004,2.675"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#Avnet ZedBoard (xc7z020clg484-1) | 100 MHz Timing Closed (WNS = +1.830 ns) | 0 DSP48E1 | Bi-Directional AXI4 DMA#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="0" name="Helvetica"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.5"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="24.5,2.1"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#dbeafe"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O4">
+      <dia:attribute name="obj_pos"><dia:point val="0.8,3.1"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="0.7000000000000001,3.0;12.3,21.700000000000003"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="0.8,3.1"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="11.4"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="18.5"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.1"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#1d4ed8"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#eff6ff"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O5">
+      <dia:attribute name="obj_pos"><dia:point val="0.8,3.1"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="0.74,3.04;12.260000000000002,4.359999999999999"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="0.8,3.1"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="11.4"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="1.2"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.06"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#1d4ed8"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#1d4ed8"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.2"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O6">
+      <dia:attribute name="obj_pos"><dia:point val="6.5,3.72"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="-4.026999999999999,3.0530000000000004;17.027,4.3870000000000005"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#Zynq-7020 Processing System (PS7)#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.58"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="6.5,3.72"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#ffffff"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O7">
+      <dia:attribute name="obj_pos"><dia:point val="1.4,4.9"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="1.3299999999999998,4.83;11.67,8.370000000000001"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="1.4,4.9"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="10.2"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="3.4"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.07"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#2563eb"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#ffffff"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.2"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O8">
+      <dia:attribute name="obj_pos"><dia:point val="6.5,5.75"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="-2.9380000000000006,5.152;15.938,6.348"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#Dual-Core ARM Cortex-A9 @ 667 MHz#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.52"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="6.5,5.75"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#1e3a8a"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O9">
+      <dia:attribute name="obj_pos"><dia:point val="6.5,6.55"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="-3.6640000000000015,5.032;16.664,8.068"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#Bare-Metal Firmware (Vitis 2023.2)
+Mailbox Modes: 1=Core, 2=Sobel, 3=Voice AI
+PMU Cycle Counter &amp; SW Golden Check#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="0" name="Helvetica"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.44"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="6.5,6.55"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#334155"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O10">
+      <dia:attribute name="obj_pos"><dia:point val="1.4,9.0"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="1.3299999999999998,8.93;11.67,12.57"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="1.4,9.0"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="10.2"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="3.5"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.07"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#2563eb"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#ffffff"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.2"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O11">
+      <dia:attribute name="obj_pos"><dia:point val="6.5,9.85"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="-2.3660000000000014,9.251999999999999;15.366000000000001,10.448"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#DDR3 Memory Controller (512 MB)#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.52"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="6.5,9.85"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#1e3a8a"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O12">
+      <dia:attribute name="obj_pos"><dia:point val="6.5,10.75"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="-3.9060000000000006,9.2665;16.906,12.2335"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#dma_tx_buffer (INT8 Activations &amp; Weights)
+img_in_dma (128x128 Cameraman / Spectrogram)
+output_image (128x128 Sobel Edge Map)#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="0" name="Helvetica"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.43"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="6.5,10.75"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#334155"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O13">
+      <dia:attribute name="obj_pos"><dia:point val="1.4,13.2"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="1.3299999999999998,13.129999999999999;11.67,15.57"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="1.4,13.2"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="10.2"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="2.3"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.07"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#2563eb"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#ffffff"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.2"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O14">
+      <dia:attribute name="obj_pos"><dia:point val="6.5,13.95"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="-4.0600000000000005,13.398;17.060000000000002,14.501999999999999"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#UART1 Console (MIO 48-49 @ 115,200 baud)#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.48"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="6.5,13.95"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#1e3a8a"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O15">
+      <dia:attribute name="obj_pos"><dia:point val="6.5,14.7"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="-4.142500000000002,14.205499999999999;17.142500000000002,15.1945"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#PuTTY Silicon Logs + Python Visual Dashboards#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="0" name="Helvetica"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.43"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="6.5,14.7"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#334155"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O16">
+      <dia:attribute name="obj_pos"><dia:point val="8.1,16.3"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="8.04,16.240000000000002;12.26,17.36"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="8.1,16.3"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="4.1"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="1.0"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.06"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#1d4ed8"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#dbeafe"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.15"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O17">
+      <dia:attribute name="obj_pos"><dia:point val="10.15,16.82"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="6.5200000000000005,16.314;13.780000000000001,17.326"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#M_AXI_GP0 (32b)#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.44"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="10.15,16.82"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#1e3a8a"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O18">
+      <dia:attribute name="obj_pos"><dia:point val="8.1,17.8"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="8.04,17.740000000000002;12.26,18.86"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="8.1,17.8"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="4.1"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="1.0"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.06"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#1d4ed8"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#dbeafe"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.15"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O19">
+      <dia:attribute name="obj_pos"><dia:point val="10.15,18.32"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="6.5200000000000005,17.814;13.780000000000001,18.826"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#S_AXI_HP0 (32b)#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.44"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="10.15,18.32"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#1e3a8a"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O20">
+      <dia:attribute name="obj_pos"><dia:point val="8.1,19.3"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="8.04,19.240000000000002;12.26,20.36"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="8.1,19.3"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="4.1"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="1.0"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.06"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#dc2626"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#fee2e2"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.15"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O21">
+      <dia:attribute name="obj_pos"><dia:point val="10.15,19.82"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="7.246,19.314;13.054,20.326"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#IRQ_F2P[1:0]#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.44"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="10.15,19.82"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#991b1b"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O22">
+      <dia:attribute name="obj_pos"><dia:point val="4.5,18.0"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="2.1239999999999997,16.896;6.876,19.104"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#FCLK_CLK0
+100.0 MHz#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.48"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="4.5,18.0"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#1e40af"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O23">
+      <dia:attribute name="obj_pos"><dia:point val="13.2,3.1"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="13.1,3.0;24.1,21.700000000000003"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="13.2,3.1"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="10.8"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="18.5"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.1"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#0f766e"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#f0fdfa"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O24">
+      <dia:attribute name="obj_pos"><dia:point val="13.2,3.1"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="13.139999999999999,3.04;24.06,4.359999999999999"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="13.2,3.1"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="10.8"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="1.2"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.06"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#0f766e"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#0f766e"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.2"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O25">
+      <dia:attribute name="obj_pos"><dia:point val="18.6,3.72"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="7.511999999999999,3.076;29.688000000000002,4.364"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#PL Interconnect &amp; Bi-Directional DMA#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.56"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="18.6,3.72"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#ffffff"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O26">
+      <dia:attribute name="obj_pos"><dia:point val="13.9,5.0"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="13.83,4.93;23.37,7.7700000000000005"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="13.9,5.0"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="9.4"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="2.7"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.07"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#0d9488"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#ffffff"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.2"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O27">
+      <dia:attribute name="obj_pos"><dia:point val="18.6,5.8"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="10.350000000000001,5.225;26.85,6.375"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#AXI Interconnect (GP0 Control)#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.5"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="18.6,5.8"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#115e59"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O28">
+      <dia:attribute name="obj_pos"><dia:point val="18.6,6.6"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="9.8495,5.611;27.350500000000004,7.5889999999999995"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#M00_AXI -&gt; STVP-128 (0x4000_0000)
+M01_AXI -&gt; AXI DMA Ctrl (0x4040_0000)#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="0" name="Helvetica"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.43"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="18.6,6.6"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#334155"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O29">
+      <dia:attribute name="obj_pos"><dia:point val="13.9,8.7"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="13.82,8.62;23.38,13.68"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="13.9,8.7"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="9.4"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="4.9"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.08"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#0284c7"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#e0f2fe"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.25"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O30">
+      <dia:attribute name="obj_pos"><dia:point val="18.6,9.4"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="9.811000000000002,8.8595;27.389000000000003,9.9405"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#AXI DMA 7.1 (Direct Register Mode)#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.47"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="18.6,9.4"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#0369a1"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O31">
+      <dia:attribute name="obj_pos"><dia:point val="14.5,10.05"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="14.44,9.99;22.759999999999998,11.46"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="14.5,10.05"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="8.2"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="1.35"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.06"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#0369a1"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#ffffff"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.15"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O32">
+      <dia:attribute name="obj_pos"><dia:point val="18.6,10.72"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="9.8495,10.2255;27.350500000000004,11.214500000000001"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#MM2S Channel (DDR3 -&gt; AXI4-Stream TX)#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.43"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="18.6,10.72"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#0c4a6e"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O33">
+      <dia:attribute name="obj_pos"><dia:point val="14.5,11.75"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="14.44,11.69;22.759999999999998,13.16"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="14.5,11.75"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="8.2"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="1.35"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.06"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#0369a1"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#ffffff"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.15"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O34">
+      <dia:attribute name="obj_pos"><dia:point val="18.6,12.42"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="9.8495,11.9255;27.350500000000004,12.9145"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#S2MM Channel (AXI4-Stream RX -&gt; DDR3)#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.43"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="18.6,12.42"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#0c4a6e"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O35">
+      <dia:attribute name="obj_pos"><dia:point val="13.9,14.5"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="13.83,14.43;23.37,17.27"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="13.9,14.5"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="9.4"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="2.7"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.07"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#0d9488"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#ffffff"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.2"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O36">
+      <dia:attribute name="obj_pos"><dia:point val="18.6,15.3"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="10.515,14.736500000000001;26.685000000000002,15.8635"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#AXI SmartConnect (axi_smc_hp0)#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.49"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="18.6,15.3"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#115e59"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O37">
+      <dia:attribute name="obj_pos"><dia:point val="18.6,16.15"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="10.284,15.184;26.916000000000004,17.116"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#Arbitrates MM2S &amp; S2MM Masters
+onto 32-bit High-Perf Port @ 100 MHz#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="0" name="Helvetica"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.42"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="18.6,16.15"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#334155"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O38">
+      <dia:attribute name="obj_pos"><dia:point val="13.9,18.8"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="13.83,18.73;23.37,20.77"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="13.9,18.8"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="9.4"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="1.9"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.07"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#dc2626"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#fef2f2"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.2"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O39">
+      <dia:attribute name="obj_pos"><dia:point val="18.6,19.45"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="11.1035,18.909499999999998;26.096500000000002,19.9905"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#xlconcat_0 (Interrupt Concat)#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.47"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="18.6,19.45"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#991b1b"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O40">
+      <dia:attribute name="obj_pos"><dia:point val="18.6,20.12"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="10.9,19.66;26.300000000000004,20.580000000000002"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#STVP-128 DONE + DMA IRQs -&gt; IRQ_F2P#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="0" name="Helvetica"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.4"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="18.6,20.12"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#7f1d1d"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O41">
+      <dia:attribute name="obj_pos"><dia:point val="26.2,3.1"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="26.099999999999998,3.0;48.300000000000004,21.700000000000003"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="26.2,3.1"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="22.0"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="18.5"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.1"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#6d28d9"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#f5f3ff"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O42">
+      <dia:attribute name="obj_pos"><dia:point val="26.2,3.1"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="26.14,3.04;48.260000000000005,4.359999999999999"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="26.2,3.1"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="22.0"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="1.2"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.06"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#6d28d9"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#5b21b6"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.2"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O43">
+      <dia:attribute name="obj_pos"><dia:point val="37.2,3.72"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="16.255999999999997,3.076;58.144000000000005,4.364"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#STVP-128 Custom IP Core (sparse_tensor_dma_0 @ 0x4000_0000, 100 MHz)#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.56"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="37.2,3.72"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#ffffff"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O44">
+      <dia:attribute name="obj_pos"><dia:point val="27.0,4.9"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="26.93,4.83;47.47,7.670000000000001"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="27.0,4.9"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="20.4"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="2.7"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.07"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#7c3aed"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#ffffff"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.2"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O45">
+      <dia:attribute name="obj_pos"><dia:point val="37.2,5.65"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="18.456000000000003,5.098000000000001;55.944,6.202"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#AXI4-Lite Slave &amp; FSM Controller (S_IDLE -&gt; S_RUN -&gt; S_FLUSH -&gt; S_DONE)#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.48"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="37.2,5.65"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#4c1d95"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O46">
+      <dia:attribute name="obj_pos"><dia:point val="37.2,6.45"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="15.777500000000003,5.507000000000001;58.6225,7.393"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#REG_CTRL (START/CLEAR/MODE) | REG_STATUS (BUSY/DONE) | REG_VEC_LEN (16,384)
+REG_RESULT (32b) | REG_NONZERO | REG_ZEROSKIP | REG_CYCLES | REG_MAGIC_ID = 0x53545650 ("STVP")#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="0" name="Helvetica"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.41"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="37.2,6.45"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#334155"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O47">
+      <dia:attribute name="obj_pos"><dia:point val="27.0,8.3"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="26.92,8.22;47.48,13.88"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="27.0,8.3"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="20.4"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="5.5"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.08"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#15803d"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#f0fdf4"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.25"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O48">
+      <dia:attribute name="obj_pos"><dia:point val="37.2,9.0"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="18.775000000000002,8.425;55.625,9.575"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#Mode 0: 16-PE Sparse Tensor Compute Engine (Dot Product &amp; Voice AI)#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.5"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="37.2,9.0"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#14532d"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O49">
+      <dia:attribute name="obj_pos"><dia:point val="27.6,9.7"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="27.53,9.629999999999999;33.57,13.17"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="27.6,9.7"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="5.9"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="3.4"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.07"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#16a34a"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#ffffff"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.2"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O50">
+      <dia:attribute name="obj_pos"><dia:point val="30.55,10.55"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="26.326,9.998000000000001;34.774,11.102"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#16-PE SIMD Array#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.48"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="30.55,10.55"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#166534"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O51">
+      <dia:attribute name="obj_pos"><dia:point val="30.55,11.65"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="25.138,9.764000000000001;35.962,13.536"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#INT8 x INT8 Multipliers
+Zero-Operand Gating:
+If a_j == 0, hold &amp; skip
+(0 DSP48E1 slices)#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="0" name="Helvetica"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.41"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="30.55,11.65"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#334155"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O52">
+      <dia:attribute name="obj_pos"><dia:point val="34.5,9.7"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="34.43,9.629999999999999;40.67,13.17"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="34.5,9.7"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="6.1"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="3.4"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.07"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#16a34a"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#ffffff"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.2"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O53">
+      <dia:attribute name="obj_pos"><dia:point val="37.55,10.55"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="32.797999999999995,9.998000000000001;42.302,11.102"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#4-Level Adder Tree#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.48"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="37.55,10.55"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#166534"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O54">
+      <dia:attribute name="obj_pos"><dia:point val="37.55,11.65"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="31.461499999999997,9.764000000000001;43.63849999999999,13.536"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#L1 (8 add) -&gt; L2 (4 add)
++ Pipeline Registers
+-&gt; L3 (2 add) -&gt; L4 (1 add)
+16b -&gt; 20b Growth#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="0" name="Helvetica"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.41"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="37.55,11.65"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#334155"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O55">
+      <dia:attribute name="obj_pos"><dia:point val="41.6,9.7"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="41.53,9.629999999999999;46.870000000000005,13.17"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="41.6,9.7"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="5.2"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="3.4"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.07"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#16a34a"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#ffffff"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.2"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O56">
+      <dia:attribute name="obj_pos"><dia:point val="44.2,10.55"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="39.393,10.021;49.007000000000005,11.079"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#Accumulator &amp; Stats#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.46"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="44.2,10.55"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#166534"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O57">
+      <dia:attribute name="obj_pos"><dia:point val="44.2,11.65"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="39.690000000000005,9.764000000000001;48.71,13.536"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#32-bit Signed Sum Y
+Active Counter (NZ)
+Gated Counter (Skip)
+WNS = +1.830 ns#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="0" name="Helvetica"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.41"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="44.2,11.65"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#334155"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Line" version="0" id="O58">
+      <dia:attribute name="obj_pos"><dia:point val="33.5,11.4"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="33.0,10.9;35.0,11.9"/></dia:attribute>
+      <dia:attribute name="conn_endpoints"><dia:point val="33.5,11.4"/><dia:point val="34.5,11.4"/></dia:attribute>
+      <dia:attribute name="numcp"><dia:int val="1"/></dia:attribute>
+      <dia:attribute name="line_color"><dia:color val="#15803d"/></dia:attribute>
+      <dia:attribute name="line_width"><dia:real val="0.08"/></dia:attribute>
+      
+      
+      <dia:attribute name="end_arrow"><dia:enum val="3"/></dia:attribute>
+      <dia:attribute name="end_arrow_length"><dia:real val="0.45"/></dia:attribute>
+      <dia:attribute name="end_arrow_width"><dia:real val="0.40"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Line" version="0" id="O59">
+      <dia:attribute name="obj_pos"><dia:point val="40.6,11.4"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="40.1,10.9;42.1,11.9"/></dia:attribute>
+      <dia:attribute name="conn_endpoints"><dia:point val="40.6,11.4"/><dia:point val="41.6,11.4"/></dia:attribute>
+      <dia:attribute name="numcp"><dia:int val="1"/></dia:attribute>
+      <dia:attribute name="line_color"><dia:color val="#15803d"/></dia:attribute>
+      <dia:attribute name="line_width"><dia:real val="0.08"/></dia:attribute>
+      
+      
+      <dia:attribute name="end_arrow"><dia:enum val="3"/></dia:attribute>
+      <dia:attribute name="end_arrow_length"><dia:real val="0.45"/></dia:attribute>
+      <dia:attribute name="end_arrow_width"><dia:real val="0.40"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O60">
+      <dia:attribute name="obj_pos"><dia:point val="27.0,14.5"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="26.92,14.42;47.48,20.08"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="27.0,14.5"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="20.4"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="5.5"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.08"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#b45309"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#fffbeb"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.25"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O61">
+      <dia:attribute name="obj_pos"><dia:point val="37.2,15.2"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="18.5,14.625;55.900000000000006,15.774999999999999"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#Mode 1: Streaming 3x3 Sobel 2D Vision Engine (1 Pixel / Clock Cycle)#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.5"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="37.2,15.2"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#78350f"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O62">
+      <dia:attribute name="obj_pos"><dia:point val="27.6,15.9"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="27.53,15.83;33.57,19.37"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="27.6,15.9"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="5.9"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="3.4"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.07"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#d97706"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#ffffff"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.2"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O63">
+      <dia:attribute name="obj_pos"><dia:point val="30.55,16.75"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="26.062,16.198;35.038000000000004,17.302"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#Dual Line Buffers#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.48"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="30.55,16.75"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#92400e"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O64">
+      <dia:attribute name="obj_pos"><dia:point val="30.55,17.85"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="25.363500000000002,15.964000000000002;35.7365,19.736"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#L0 &amp; L1 (2 x 128 Bytes)
+2.5 On-Chip BRAM Tiles
+Single-Pass Raster
+(No DDR Re-reads)#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="0" name="Helvetica"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.41"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="30.55,17.85"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#334155"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O65">
+      <dia:attribute name="obj_pos"><dia:point val="34.5,15.9"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="34.43,15.83;40.67,19.37"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="34.5,15.9"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="6.1"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="3.4"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.07"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#d97706"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#ffffff"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.2"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O66">
+      <dia:attribute name="obj_pos"><dia:point val="37.55,16.75"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="31.983999999999995,16.221;43.116,17.279"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#3x3 Window &amp; Gradients#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.46"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="37.55,16.75"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#92400e"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O67">
+      <dia:attribute name="obj_pos"><dia:point val="37.55,17.85"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="31.912499999999998,15.964000000000002;43.1875,19.736"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#3x3 Shift-Reg Window
+Pipelined Gx &amp; Gy Kernels
+|G| = min(|Gx|+|Gy|, 255)
+8-bit Edge Magnitude#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="0" name="Helvetica"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.41"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="37.55,17.85"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#334155"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O68">
+      <dia:attribute name="obj_pos"><dia:point val="41.6,15.9"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="41.53,15.83;46.870000000000005,19.37"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="41.6,15.9"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="5.2"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="3.4"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.07"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#d97706"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#ffffff"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.2"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O69">
+      <dia:attribute name="obj_pos"><dia:point val="44.2,16.75"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="39.14,16.221;49.260000000000005,17.279"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#32-bit Stream Packer#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.46"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="44.2,16.75"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#92400e"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O70">
+      <dia:attribute name="obj_pos"><dia:point val="44.2,17.85"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="38.788000000000004,15.964000000000002;49.612,19.736"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#Packs 4 Edge Pixels/Beat
+AXI4-Stream Master
+TLAST on Frame End
+-&gt; DMA S2MM#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="0" name="Helvetica"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.41"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="44.2,17.85"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#334155"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Line" version="0" id="O71">
+      <dia:attribute name="obj_pos"><dia:point val="33.5,17.6"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="33.0,17.1;35.0,18.1"/></dia:attribute>
+      <dia:attribute name="conn_endpoints"><dia:point val="33.5,17.6"/><dia:point val="34.5,17.6"/></dia:attribute>
+      <dia:attribute name="numcp"><dia:int val="1"/></dia:attribute>
+      <dia:attribute name="line_color"><dia:color val="#b45309"/></dia:attribute>
+      <dia:attribute name="line_width"><dia:real val="0.08"/></dia:attribute>
+      
+      
+      <dia:attribute name="end_arrow"><dia:enum val="3"/></dia:attribute>
+      <dia:attribute name="end_arrow_length"><dia:real val="0.45"/></dia:attribute>
+      <dia:attribute name="end_arrow_width"><dia:real val="0.40"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Line" version="0" id="O72">
+      <dia:attribute name="obj_pos"><dia:point val="40.6,17.6"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="40.1,17.1;42.1,18.1"/></dia:attribute>
+      <dia:attribute name="conn_endpoints"><dia:point val="40.6,17.6"/><dia:point val="41.6,17.6"/></dia:attribute>
+      <dia:attribute name="numcp"><dia:int val="1"/></dia:attribute>
+      <dia:attribute name="line_color"><dia:color val="#b45309"/></dia:attribute>
+      <dia:attribute name="line_width"><dia:real val="0.08"/></dia:attribute>
+      
+      
+      <dia:attribute name="end_arrow"><dia:enum val="3"/></dia:attribute>
+      <dia:attribute name="end_arrow_length"><dia:real val="0.45"/></dia:attribute>
+      <dia:attribute name="end_arrow_width"><dia:real val="0.40"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O73">
+      <dia:attribute name="obj_pos"><dia:point val="12.2,16.8"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="11.7,5.85;14.4,17.3"/></dia:attribute>
+      <dia:attribute name="poly_points"><dia:point val="12.2,16.8"/><dia:point val="12.7,16.8"/><dia:point val="12.7,6.35"/><dia:point val="13.9,6.35"/></dia:attribute>
+      <dia:attribute name="line_color"><dia:color val="#1d4ed8"/></dia:attribute>
+      <dia:attribute name="line_width"><dia:real val="0.09"/></dia:attribute>
+      
+      
+      <dia:attribute name="end_arrow"><dia:enum val="3"/></dia:attribute>
+      <dia:attribute name="end_arrow_length"><dia:real val="0.45"/></dia:attribute>
+      <dia:attribute name="end_arrow_width"><dia:real val="0.40"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Line" version="0" id="O74">
+      <dia:attribute name="obj_pos"><dia:point val="18.6,7.7"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="18.1,7.2;19.1,9.2"/></dia:attribute>
+      <dia:attribute name="conn_endpoints"><dia:point val="18.6,7.7"/><dia:point val="18.6,8.7"/></dia:attribute>
+      <dia:attribute name="numcp"><dia:int val="1"/></dia:attribute>
+      <dia:attribute name="line_color"><dia:color val="#0d9488"/></dia:attribute>
+      <dia:attribute name="line_width"><dia:real val="0.09"/></dia:attribute>
+      
+      
+      <dia:attribute name="end_arrow"><dia:enum val="3"/></dia:attribute>
+      <dia:attribute name="end_arrow_length"><dia:real val="0.45"/></dia:attribute>
+      <dia:attribute name="end_arrow_width"><dia:real val="0.40"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Line" version="0" id="O75">
+      <dia:attribute name="obj_pos"><dia:point val="23.3,6.25"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="22.8,5.75;27.5,6.75"/></dia:attribute>
+      <dia:attribute name="conn_endpoints"><dia:point val="23.3,6.25"/><dia:point val="27.0,6.25"/></dia:attribute>
+      <dia:attribute name="numcp"><dia:int val="1"/></dia:attribute>
+      <dia:attribute name="line_color"><dia:color val="#0d9488"/></dia:attribute>
+      <dia:attribute name="line_width"><dia:real val="0.09"/></dia:attribute>
+      
+      
+      <dia:attribute name="end_arrow"><dia:enum val="3"/></dia:attribute>
+      <dia:attribute name="end_arrow_length"><dia:real val="0.45"/></dia:attribute>
+      <dia:attribute name="end_arrow_width"><dia:real val="0.40"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O76">
+      <dia:attribute name="obj_pos"><dia:point val="24.15,5.42"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="24.139999999999997,5.41;26.16,6.08"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="24.15,5.42"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="2.0"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="0.65"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.01"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#ffffff"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#f8fafc"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.1"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O77">
+      <dia:attribute name="obj_pos"><dia:point val="25.15,5.75"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="23.219499999999996,5.3015;27.0805,6.1985"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#AXI4-Lite#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.39"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="25.15,5.75"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#0f766e"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O78">
+      <dia:attribute name="obj_pos"><dia:point val="14.5,10.72"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="13.05,10.22;15.0,15.9"/></dia:attribute>
+      <dia:attribute name="poly_points"><dia:point val="14.5,10.72"/><dia:point val="13.55,10.72"/><dia:point val="13.55,15.4"/><dia:point val="13.9,15.4"/></dia:attribute>
+      <dia:attribute name="line_color"><dia:color val="#0284c7"/></dia:attribute>
+      <dia:attribute name="line_width"><dia:real val="0.09"/></dia:attribute>
+      
+      <dia:attribute name="start_arrow"><dia:enum val="3"/></dia:attribute>
+      <dia:attribute name="start_arrow_length"><dia:real val="0.45"/></dia:attribute>
+      <dia:attribute name="start_arrow_width"><dia:real val="0.40"/></dia:attribute>
+      
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O79">
+      <dia:attribute name="obj_pos"><dia:point val="14.5,12.42"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="12.88,11.92;15.0,16.8"/></dia:attribute>
+      <dia:attribute name="poly_points"><dia:point val="14.5,12.42"/><dia:point val="13.38,12.42"/><dia:point val="13.38,16.3"/><dia:point val="13.9,16.3"/></dia:attribute>
+      <dia:attribute name="line_color"><dia:color val="#0284c7"/></dia:attribute>
+      <dia:attribute name="line_width"><dia:real val="0.09"/></dia:attribute>
+      
+      
+      <dia:attribute name="end_arrow"><dia:enum val="3"/></dia:attribute>
+      <dia:attribute name="end_arrow_length"><dia:real val="0.45"/></dia:attribute>
+      <dia:attribute name="end_arrow_width"><dia:real val="0.40"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O80">
+      <dia:attribute name="obj_pos"><dia:point val="13.9,15.85"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="11.7,15.35;14.4,18.8"/></dia:attribute>
+      <dia:attribute name="poly_points"><dia:point val="13.9,15.85"/><dia:point val="12.9,15.85"/><dia:point val="12.9,18.3"/><dia:point val="12.2,18.3"/></dia:attribute>
+      <dia:attribute name="line_color"><dia:color val="#0d9488"/></dia:attribute>
+      <dia:attribute name="line_width"><dia:real val="0.1"/></dia:attribute>
+      
+      <dia:attribute name="start_arrow"><dia:enum val="3"/></dia:attribute>
+      <dia:attribute name="start_arrow_length"><dia:real val="0.45"/></dia:attribute>
+      <dia:attribute name="start_arrow_width"><dia:real val="0.40"/></dia:attribute>
+      <dia:attribute name="end_arrow"><dia:enum val="3"/></dia:attribute>
+      <dia:attribute name="end_arrow_length"><dia:real val="0.45"/></dia:attribute>
+      <dia:attribute name="end_arrow_width"><dia:real val="0.40"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O81">
+      <dia:attribute name="obj_pos"><dia:point val="22.7,10.72"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="22.2,10.22;27.5,11.22"/></dia:attribute>
+      <dia:attribute name="poly_points"><dia:point val="22.7,10.72"/><dia:point val="27.0,10.72"/></dia:attribute>
+      <dia:attribute name="line_color"><dia:color val="#0284c7"/></dia:attribute>
+      <dia:attribute name="line_width"><dia:real val="0.1"/></dia:attribute>
+      
+      
+      <dia:attribute name="end_arrow"><dia:enum val="3"/></dia:attribute>
+      <dia:attribute name="end_arrow_length"><dia:real val="0.45"/></dia:attribute>
+      <dia:attribute name="end_arrow_width"><dia:real val="0.40"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O82">
+      <dia:attribute name="obj_pos"><dia:point val="25.0,10.72"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="24.5,10.22;27.5,17.8"/></dia:attribute>
+      <dia:attribute name="poly_points"><dia:point val="25.0,10.72"/><dia:point val="25.0,17.3"/><dia:point val="27.0,17.3"/></dia:attribute>
+      <dia:attribute name="line_color"><dia:color val="#0284c7"/></dia:attribute>
+      <dia:attribute name="line_width"><dia:real val="0.1"/></dia:attribute>
+      
+      
+      <dia:attribute name="end_arrow"><dia:enum val="3"/></dia:attribute>
+      <dia:attribute name="end_arrow_length"><dia:real val="0.45"/></dia:attribute>
+      <dia:attribute name="end_arrow_width"><dia:real val="0.40"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O83">
+      <dia:attribute name="obj_pos"><dia:point val="44.2,19.3"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="22.2,11.92;44.7,21.35"/></dia:attribute>
+      <dia:attribute name="poly_points"><dia:point val="44.2,19.3"/><dia:point val="44.2,20.85"/><dia:point val="24.55,20.85"/><dia:point val="24.55,12.42"/><dia:point val="22.7,12.42"/></dia:attribute>
+      <dia:attribute name="line_color"><dia:color val="#b45309"/></dia:attribute>
+      <dia:attribute name="line_width"><dia:real val="0.1"/></dia:attribute>
+      
+      
+      <dia:attribute name="end_arrow"><dia:enum val="3"/></dia:attribute>
+      <dia:attribute name="end_arrow_length"><dia:real val="0.45"/></dia:attribute>
+      <dia:attribute name="end_arrow_width"><dia:real val="0.40"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O84">
+      <dia:attribute name="obj_pos"><dia:point val="29.8,20.48"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="29.76,20.44;42.839999999999996,21.24"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="29.8,20.48"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="13.0"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="0.72"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.04"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#d97706"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#fffbeb"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.15"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O85">
+      <dia:attribute name="obj_pos"><dia:point val="36.3,20.85"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="23.429999999999993,20.401500000000002;49.17,21.2985"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#S2MM AXI4-Stream Write-Back (128x128 Sobel Edge Map -&gt; DDR3)#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.39"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="36.3,20.85"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#92400e"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - PolyLine" version="0" id="O86">
+      <dia:attribute name="obj_pos"><dia:point val="27.0,7.1"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="22.8,6.6;27.5,20.25"/></dia:attribute>
+      <dia:attribute name="poly_points"><dia:point val="27.0,7.1"/><dia:point val="25.85,7.1"/><dia:point val="25.85,19.75"/><dia:point val="23.3,19.75"/></dia:attribute>
+      <dia:attribute name="line_color"><dia:color val="#dc2626"/></dia:attribute>
+      <dia:attribute name="line_width"><dia:real val="0.08"/></dia:attribute>
+      <dia:attribute name="line_style"><dia:enum val="1"/></dia:attribute>
+      <dia:attribute name="dashlength"><dia:real val="0.35"/></dia:attribute>
+      
+      <dia:attribute name="end_arrow"><dia:enum val="3"/></dia:attribute>
+      <dia:attribute name="end_arrow_length"><dia:real val="0.45"/></dia:attribute>
+      <dia:attribute name="end_arrow_width"><dia:real val="0.40"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Line" version="0" id="O87">
+      <dia:attribute name="obj_pos"><dia:point val="13.9,19.82"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="11.7,19.32;14.4,20.32"/></dia:attribute>
+      <dia:attribute name="conn_endpoints"><dia:point val="13.9,19.82"/><dia:point val="12.2,19.82"/></dia:attribute>
+      <dia:attribute name="numcp"><dia:int val="1"/></dia:attribute>
+      <dia:attribute name="line_color"><dia:color val="#dc2626"/></dia:attribute>
+      <dia:attribute name="line_width"><dia:real val="0.08"/></dia:attribute>
+      <dia:attribute name="line_style"><dia:enum val="1"/></dia:attribute>
+      <dia:attribute name="dashlength"><dia:real val="0.35"/></dia:attribute>
+      
+      <dia:attribute name="end_arrow"><dia:enum val="3"/></dia:attribute>
+      <dia:attribute name="end_arrow_length"><dia:real val="0.45"/></dia:attribute>
+      <dia:attribute name="end_arrow_width"><dia:real val="0.40"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O88">
+      <dia:attribute name="obj_pos"><dia:point val="23.5,9.3"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="23.46,9.260000000000002;25.74,10.22"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="23.5,9.3"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="2.2"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="0.88"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.04"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#0284c7"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#f0f9ff"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.12"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O89">
+      <dia:attribute name="obj_pos"><dia:point val="24.6,9.75"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="22.6035,8.991;26.596500000000002,10.509"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#MM2S 32b
+AXI4-Stream#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.33"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="24.6,9.75"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#0369a1"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O90">
+      <dia:attribute name="obj_pos"><dia:point val="0.8,22.3"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="0.7200000000000001,22.220000000000002;48.279999999999994,26.88"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="0.8,22.3"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="47.4"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="4.5"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.08"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#334155"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#f1f5f9"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.25"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O91">
+      <dia:attribute name="obj_pos"><dia:point val="24.5,22.95"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="-3.8140000000000036,22.352;52.81400000000001,23.548"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#Silicon-Verified Real-World Applications on ZedBoard (100% Bit-Exact Match vs. ARM Software Golden)#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.52"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="24.5,22.95"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#0f172a"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O92">
+      <dia:attribute name="obj_pos"><dia:point val="1.4,23.5"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="1.3299999999999998,23.43;16.27,26.37"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="1.4,23.5"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="14.8"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="2.8"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.07"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#16a34a"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#ffffff"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.2"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O93">
+      <dia:attribute name="obj_pos"><dia:point val="8.8,24.22"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="-0.17600000000000016,23.668;17.776000000000003,24.772"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#Demo 1: 128x128 Sparse Dot Product#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.48"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="8.8,24.22"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#166534"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O94">
+      <dia:attribute name="obj_pos"><dia:point val="8.8,25.18"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="-1.1219999999999999,24.237;18.722,26.123"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#16,384 INT8xINT8 Elements | Y = 21 (Exact)
+76.7% Multipliers Zero-Gated (12,561/16,384)#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="0" name="Helvetica"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.41"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="8.8,25.18"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#334155"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O95">
+      <dia:attribute name="obj_pos"><dia:point val="17.1,23.5"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="17.03,23.43;31.970000000000002,26.37"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="17.1,23.5"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="14.8"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="2.8"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.07"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#d97706"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#ffffff"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.2"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O96">
+      <dia:attribute name="obj_pos"><dia:point val="24.5,24.22"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="12.884,23.668;36.116,24.772"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#App 1 (Demo 2): 128x128 Sobel Edge Detection#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.48"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="24.5,24.22"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#92400e"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O97">
+      <dia:attribute name="obj_pos"><dia:point val="24.5,25.18"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="14.3525,24.237;34.6475,26.123"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#Cameraman Image via Bi-Directional AXI DMA
+1 Pixel/Cycle Line-Buffered Filtering -&gt; DDR3#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="0" name="Helvetica"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.41"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="24.5,25.18"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#334155"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Box" version="0" id="O98">
+      <dia:attribute name="obj_pos"><dia:point val="32.8,23.5"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="32.73,23.43;47.669999999999995,26.37"/></dia:attribute>
+      <dia:attribute name="elem_corner"><dia:point val="32.8,23.5"/></dia:attribute>
+      <dia:attribute name="elem_width"><dia:real val="14.8"/></dia:attribute>
+      <dia:attribute name="elem_height"><dia:real val="2.8"/></dia:attribute>
+      <dia:attribute name="border_width"><dia:real val="0.07"/></dia:attribute>
+      <dia:attribute name="border_color"><dia:color val="#7c3aed"/></dia:attribute>
+      <dia:attribute name="inner_color"><dia:color val="#ffffff"/></dia:attribute>
+      <dia:attribute name="show_background"><dia:boolean val="true"/></dia:attribute>
+      <dia:attribute name="corner_radius"><dia:real val="0.2"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O99">
+      <dia:attribute name="obj_pos"><dia:point val="40.2,24.22"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="28.584000000000003,23.668;51.816,24.772"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#App 2 (Demo 3): Voice Keyword AI (Digit "7")#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="80" name="Helvetica-Bold"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.48"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="40.2,24.22"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#5b21b6"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+    <dia:object type="Standard - Text" version="1" id="O100">
+      <dia:attribute name="obj_pos"><dia:point val="40.2,25.18"/></dia:attribute>
+      <dia:attribute name="obj_bb"><dia:rectangle val="29.1505,24.237;51.249500000000005,26.123"/></dia:attribute>
+      <dia:attribute name="text">
+        <dia:composite type="text">
+          <dia:attribute name="string"><dia:string>#FSDD 8kHz Speech -&gt; 128x128 Spectrogram
+46.4% Silence Gated (7,601/16,384) | Score 16,699#</dia:string></dia:attribute>
+          <dia:attribute name="font"><dia:font family="sans" style="0" name="Helvetica"/></dia:attribute>
+          <dia:attribute name="height"><dia:real val="0.41"/></dia:attribute>
+          <dia:attribute name="pos"><dia:point val="40.2,25.18"/></dia:attribute>
+          <dia:attribute name="color"><dia:color val="#334155"/></dia:attribute>
+          <dia:attribute name="alignment"><dia:enum val="1"/></dia:attribute>
+        </dia:composite>
+      </dia:attribute>
+      <dia:attribute name="valign"><dia:enum val="3"/></dia:attribute>
+    </dia:object>
+  </dia:layer>
+</dia:diagram>
