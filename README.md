@@ -181,7 +181,7 @@ stvp128-sparse-fpga-accelerator/
 
 ## Authors, Acknowledgements & References
 
-### Authors *(Equal Contributions)*
+### Authors 
 - **Harshit Oraon** (`123EC0027`)
 - **Mridul S Kumar** (`123EC0006`)
 - **Ashish Prajapati** (`123EC0011`)
